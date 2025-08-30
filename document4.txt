@@ -1,0 +1,3 @@
+ritik@example.com    ritikpassword
+alice@example.com    alice123
+bob@example.com      bob@2025
